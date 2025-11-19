@@ -2,11 +2,11 @@
 
 ## 小米 GetApps ｜华为 AppGallery ｜三星 Galaxy Store
 
-**覆盖规模・开发者要求・上架流程・合规与分成（Markdown 版）**
+**覆盖规模・开发者要求・上架流程・合规与分成**
 
 ---
 
-## 🧭 一页速览（Executive Cards）
+## 🧭 一页速览
 
 ### 🟦 华为 AppGallery（海外）
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 📊 关键对比表（打印友好）
+## 📊 关键对比表
 
 | 维度       | **华为 AppGallery**         | **小米 GetApps（海外）**               | **三星 Galaxy Store**                        |
 | ---------- | --------------------------- | -------------------------------------- | -------------------------------------------- |
@@ -234,21 +234,21 @@ flowchart LR
     G2-->G3[所有权验证: 空包同签名/GP APK]
     G3-->G4[上传APK/APKS & 素材合规]
     G4-->G5[选择国家/定价]
-    G5-->G6[审核 ≤3天 -> 发布]
+    G5-->G6[审核 3 天内并发布]
   end
   subgraph AppGallery
     H1[AGC 认证]-->H2[创建应用]
     H2-->H3[APK/AAB/RPK 上传]
     H3-->H4[隐私声明+标签+评级+版权]
     H4-->H5[发行国家/地区]
-    H5-->H6[审核3-5天 -> 灰度30天 -> 发布]
+    H5-->H6[审核 3 到 5 天后灰度发布]
   end
   subgraph GalaxyStore
     S1[Seller Portal]-->S2[Commercial Seller]
-    S2-->S3[上传AAB/APK(同签名)]
-    S3-->S4[Data Safety+分级+区域证书]
-    S4-->S5[可选Beta]
-    S5-->S6[提审 -> 发布]
+    S2-->S3[上传 AAB 或 APK 同签名]
+    S3-->S4[Data Safety 和分级及区域证书]
+    S4-->S5[可选 Beta 测试]
+    S5-->S6[提交审核后发布]
   end
 ```
 
